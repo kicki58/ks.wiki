@@ -1,0 +1,22 @@
+﻿#### [<-- tillbaka till kodlistor](https://github.com/kicki58/ks/wiki/Home)
+#### [<-- tillbaka till kodlista för arkeologiskt_objekt](https://github.com/kicki58/ks/wikiarkeologiskt_objekt) 
+
+
+***
+
+# pinnhål
+
+| Etikett  | Värde |
+| ------------- | ------------- |
+|skos:altLabel (sv)   | käpphål  |
+|skos:broader | arkeologiskt objekt |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition||
+|skos:exactMatch||
+|Hierarkisk nivå|2
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
+
