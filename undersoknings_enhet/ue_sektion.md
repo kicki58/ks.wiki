@@ -1,5 +1,5 @@
-﻿#### [<-- tillbaka till kodlistor](https://github.com/kicki58/ks/wiki/Home)
-#### [<-- tillbaka till kodlista för undersoknings_enhet](https://github.com/kicki58/ks/wikiundersoknings_enhet) 
+﻿#### [<-- tillbaka till kodlistor](https://github.com/kicki58/ks/wiki//Home)
+#### [<-- tillbaka till kodlista för undersoknings_enhet](https://github.com/kicki58/ks/wiki/undersoknings_enhet) 
 
 
 ***

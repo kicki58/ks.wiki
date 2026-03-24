@@ -1,5 +1,5 @@
-﻿#### [<-- tillbaka till kodlistor](https://github.com/kicki58/ks/wiki/Home)
-#### [<-- tillbaka till kodlista för arkeologiskt_objekt](https://github.com/kicki58/ks/wikiarkeologiskt_objekt) 
+﻿#### [<-- tillbaka till kodlistor](https://github.com/kicki58/ks/wiki//Home)
+#### [<-- tillbaka till kodlista för arkeologiskt_objekt](https://github.com/kicki58/ks/wiki/arkeologiskt_objekt) 
 
 
 ***

@@ -11,7 +11,7 @@ Bra länkar:<br/>
 ***
 ### Kodlistor
 
-### [arkeologiskt objekt](https://github.com/kicki58/ks/wikiarkeologiskt_objekt)<br>
-### [naturligt objekt](https://github.com/kicki58/ks/wikinaturligt_objekt)<br>
-### [stratigrafisk enhet](https://github.com/kicki58/ks/wikistratigrafisk_enhet)<br>
-### [undersökningsenhet](https://github.com/kicki58/ks/wikiundersoknings_enhet)<br>
+### [arkeologiskt objekt](https://github.com/kicki58/ks/wiki/arkeologiskt_objekt)<br>
+### [naturligt objekt](https://github.com/kicki58/ks/wiki/naturligt_objekt)<br>
+### [stratigrafisk enhet](https://github.com/kicki58/ks/wiki/stratigrafisk_enhet)<br>
+### [undersökningsenhet](https://github.com/kicki58/ks/wiki/undersoknings_enhet)<br>
