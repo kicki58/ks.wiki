@@ -1,5 +1,5 @@
 ﻿#### [<-- tillbaka till kodlistor](https://github.com/kicki58/ks/wiki//Home)
-#### [<-- tillbaka till kodlista för stratigrafisk_enhet](https://github.com/kicki58/ks/wiki/stratigrafisk_enhet) 
+#### [<-- tillbaka till kodlista för stratigrafisk_enhet](https://github.com/kicki58/ks/wiki//stratigrafisk_enhet) 
 
 
 ***

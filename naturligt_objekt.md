@@ -1,4 +1,4 @@
-﻿#### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
+﻿#### [<-- tillbaka kodlistor](https://github.com/kicki58/ks/wiki/Home) 
 
 ***
 # naturligt objekt<br>
@@ -26,5 +26,5 @@
 &emsp;[vattenhål](https://github.com/kicki58/ks/wiki/no_vattenhål)<br>
 
 ***
-#### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
+#### [<-- tillbaka kodlistor](https://github.com/kicki58/ks/wiki//Home) 
 

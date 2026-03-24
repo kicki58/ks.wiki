@@ -1,4 +1,4 @@
-﻿#### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
+﻿#### [<-- tillbaka kodlistor](https://github.com/kicki58/ks/wiki/Home) 
 
 ***
 # arkeologiskt objekt<br>
@@ -144,5 +144,5 @@
 &emsp;[ässja](https://github.com/kicki58/ks/wiki/ao_ässja)<br>
 
 ***
-#### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
+#### [<-- tillbaka kodlistor](https://github.com/kicki58/ks/wiki//Home) 
 

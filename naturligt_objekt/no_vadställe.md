@@ -1,5 +1,5 @@
 ﻿#### [<-- tillbaka till kodlistor](https://github.com/kicki58/ks/wiki//Home)
-#### [<-- tillbaka till kodlista för naturligt_objekt](https://github.com/kicki58/ks/wiki/naturligt_objekt) 
+#### [<-- tillbaka till kodlista för naturligt_objekt](https://github.com/kicki58/ks/wiki//naturligt_objekt) 
 
 
 ***

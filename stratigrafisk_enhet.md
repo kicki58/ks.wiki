@@ -1,4 +1,4 @@
-﻿#### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
+﻿#### [<-- tillbaka kodlistor](https://github.com/kicki58/ks/wiki/Home) 
 
 ***
 # stratigrafisk enhet<br>
@@ -63,5 +63,5 @@
 &emsp;[nedgrävning](https://github.com/kicki58/ks/wiki/se_nedgrävning)<br>
 
 ***
-#### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
+#### [<-- tillbaka kodlistor](https://github.com/kicki58/ks/wiki//Home) 
 

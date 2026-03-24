@@ -1,4 +1,4 @@
-﻿#### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
+﻿#### [<-- tillbaka kodlistor](https://github.com/kicki58/ks/wiki/Home) 
 
 ***
 # undersökningsenhet<br>
@@ -36,5 +36,5 @@
 &emsp;[sektion](https://github.com/kicki58/ks/wiki/ue_sektion)<br>
 
 ***
-#### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
+#### [<-- tillbaka kodlistor](https://github.com/kicki58/ks/wiki//Home) 
 
