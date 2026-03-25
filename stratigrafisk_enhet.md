@@ -4,6 +4,24 @@
 # stratigrafisk enhet<br>
 [stratigrafisk enhet](https://github.com/kicki58/ks/wiki/se_stratigrafisk_enhet)<br>
 &emsp;[fyllning](https://github.com/kicki58/ks/wiki/se_fyllning)<br>
+&emsp;[nedgrävning](https://github.com/kicki58/ks/wiki/se_nedgrävning)<br>
+&emsp;[lager](https://github.com/kicki58/ks/wiki/se_lager)<br>
+&emsp;&emsp;[kollager](https://github.com/kicki58/ks/wiki/se_kollager)<br>
+&emsp;&emsp;[brandlager](https://github.com/kicki58/ks/wiki/se_brandlager)<br>
+&emsp;&emsp;[golvlager](https://github.com/kicki58/ks/wiki/se_golvlager)<br>
+&emsp;&emsp;[naturligt lager](https://github.com/kicki58/ks/wiki/se_naturligt_lager)<br>
+&emsp;&emsp;[kulturlager](https://github.com/kicki58/ks/wiki/se_kulturlager)<br>
+&emsp;&emsp;[matjordslager](https://github.com/kicki58/ks/wiki/se_matjordslager)<br>
+&emsp;&emsp;[odlingslager](https://github.com/kicki58/ks/wiki/se_odlingslager)<br>
+&emsp;&emsp;[avfallslager](https://github.com/kicki58/ks/wiki/se_avfallslager)<br>
+&emsp;&emsp;[utjämningslager](https://github.com/kicki58/ks/wiki/se_utjämningslager)<br>
+&emsp;&emsp;[utkastlager](https://github.com/kicki58/ks/wiki/se_utkastlager)<br>
+&emsp;&emsp;[utfyllnadslager](https://github.com/kicki58/ks/wiki/se_utfyllnadslager)<br>
+&emsp;&emsp;[ytvegetationslager](https://github.com/kicki58/ks/wiki/se_ytvegetationslager)<br>
+&emsp;&emsp;[konstruktionslager](https://github.com/kicki58/ks/wiki/se_konstruktionslager)<br>
+&emsp;&emsp;[spadtagsspår](https://github.com/kicki58/ks/wiki/se_spadtagsspår)<br>
+&emsp;&emsp;[benlager](https://github.com/kicki58/ks/wiki/se_benlager)<br>
+&emsp;&emsp;[raseringslager](https://github.com/kicki58/ks/wiki/se_raseringslager)<br>
 &emsp;[konstruktion](https://github.com/kicki58/ks/wiki/se_konstruktion)<br>
 &emsp;&emsp;[murstock](https://github.com/kicki58/ks/wiki/se_murstock)<br>
 &emsp;&emsp;[stenskoning](https://github.com/kicki58/ks/wiki/se_stenskoning)<br>
@@ -43,24 +61,6 @@
 &emsp;&emsp;[kavelbro](https://github.com/kicki58/ks/wiki/se_kavelbro)<br>
 &emsp;&emsp;[försänkning](https://github.com/kicki58/ks/wiki/se_försänkning)<br>
 &emsp;&emsp;[jordvall](https://github.com/kicki58/ks/wiki/se_jordvall)<br>
-&emsp;[lager](https://github.com/kicki58/ks/wiki/se_lager)<br>
-&emsp;&emsp;[kollager](https://github.com/kicki58/ks/wiki/se_kollager)<br>
-&emsp;&emsp;[brandlager](https://github.com/kicki58/ks/wiki/se_brandlager)<br>
-&emsp;&emsp;[golvlager](https://github.com/kicki58/ks/wiki/se_golvlager)<br>
-&emsp;&emsp;[naturligt lager](https://github.com/kicki58/ks/wiki/se_naturligt_lager)<br>
-&emsp;&emsp;[kulturlager](https://github.com/kicki58/ks/wiki/se_kulturlager)<br>
-&emsp;&emsp;[matjordslager](https://github.com/kicki58/ks/wiki/se_matjordslager)<br>
-&emsp;&emsp;[odlingslager](https://github.com/kicki58/ks/wiki/se_odlingslager)<br>
-&emsp;&emsp;[avfallslager](https://github.com/kicki58/ks/wiki/se_avfallslager)<br>
-&emsp;&emsp;[utjämningslager](https://github.com/kicki58/ks/wiki/se_utjämningslager)<br>
-&emsp;&emsp;[utkastlager](https://github.com/kicki58/ks/wiki/se_utkastlager)<br>
-&emsp;&emsp;[utfyllnadslager](https://github.com/kicki58/ks/wiki/se_utfyllnadslager)<br>
-&emsp;&emsp;[ytvegetationslager](https://github.com/kicki58/ks/wiki/se_ytvegetationslager)<br>
-&emsp;&emsp;[konstruktionslager](https://github.com/kicki58/ks/wiki/se_konstruktionslager)<br>
-&emsp;&emsp;[spadtagsspår](https://github.com/kicki58/ks/wiki/se_spadtagsspår)<br>
-&emsp;&emsp;[benlager](https://github.com/kicki58/ks/wiki/se_benlager)<br>
-&emsp;&emsp;[raseringslager](https://github.com/kicki58/ks/wiki/se_raseringslager)<br>
-&emsp;[nedgrävning](https://github.com/kicki58/ks/wiki/se_nedgrävning)<br>
 
 ***
 #### [<-- tillbaka kodlistor](https://github.com/kicki58/ks/wiki//Home) 
