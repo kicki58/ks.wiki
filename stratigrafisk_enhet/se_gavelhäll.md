@@ -14,7 +14,7 @@
 |skos:closeMatch||
 |skos:definition||
 |skos:exactMatch||
-|Hierarkisk nivå|3
+|Hierarkisk nivå|4
 |skos:scopeNote||
 |skos:prefLabel (en)||
 |dct:source||
