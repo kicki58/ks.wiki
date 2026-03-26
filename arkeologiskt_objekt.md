@@ -28,7 +28,7 @@
 &emsp;&emsp;&emsp;[stenrad](https://github.com/kicki58/ks/wiki/ao_stenrad)<br>
 &emsp;&emsp;[kammargrav](https://github.com/kicki58/ks/wiki/ao_kammargrav)<br>
 &emsp;&emsp;&emsp;[träkammargrav](https://github.com/kicki58/ks/wiki/ao_träkammargrav)<br>
-&emsp;&emsp;&emsp;[kammargrav](https://github.com/kicki58/ks/wiki/ao_stenkammargrav)<br>
+&emsp;&emsp;&emsp;[stenkammargrav](https://github.com/kicki58/ks/wiki/ao_stenkammargrav)<br>
 &emsp;&emsp;&emsp;&emsp;[dös](https://github.com/kicki58/ks/wiki/ao_dös)<br>
 &emsp;&emsp;&emsp;&emsp;[gånggrift](https://github.com/kicki58/ks/wiki/ao_gånggrift)<br>
 &emsp;&emsp;&emsp;&emsp;[hällkista](https://github.com/kicki58/ks/wiki/ao_hällkista)<br>
